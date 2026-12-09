@@ -1,0 +1,1887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Mindset for IELTS 1 — Unit 1: Writing | By Teacher Hassani-Nejad</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --border: #dde3ec;
+    --text: #1a2332;
+    --text-muted: #526077;
+    --primary: #0f766e;
+    --primary-hover: #0d5e58;
+    --primary-soft: #e6f4f1;
+    --accent: #d97706;
+    --accent-soft: #fef3c7;
+    --success: #15803d;
+    --success-soft: #dcfce7;
+    --danger: #b91c1c;
+    --danger-soft: #fee2e2;
+    --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --radius: 14px;
+    --base-font: 16px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface-2: #162032;
+    --border: #334155;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --primary: #2dd4bf;
+    --primary-hover: #14b8a6;
+    --primary-soft: rgba(45, 212, 191, 0.14);
+    --accent: #fbbf24;
+    --accent-soft: rgba(251, 191, 36, 0.15);
+    --success: #4ade80;
+    --success-soft: rgba(74, 222, 128, 0.14);
+    --danger: #f87171;
+    --danger-soft: rgba(248, 113, 113, 0.15);
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  }
+
+  * { box-sizing: border-box; }
+  html { font-size: var(--base-font); scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .no-copy {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  /* In-app browser banner */
+  .webview-banner {
+    display: none;
+    background: var(--accent-soft);
+    color: var(--text);
+    border-bottom: 1px solid var(--accent);
+    padding: 10px 16px;
+    font-size: 0.88rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .webview-banner.show { display: flex; }
+
+  /* Sticky Top Header */
+  header.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  }
+  .topbar-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .badge-unit {
+    background: var(--primary);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    letter-spacing: 0.03em;
+  }
+  [data-theme="dark"] .badge-unit { color: #0f172a; }
+  .brand-title h1 {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+  .toolbar-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .icon-btn {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover { border-color: var(--primary); color: var(--primary); }
+
+  .progress-wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 16px 10px;
+  }
+  .progress-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+    font-weight: 600;
+  }
+  .progress-track {
+    height: 7px;
+    background: var(--surface-2);
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .progress-fill {
+    height: 100%;
+    background: var(--primary);
+    width: 10%;
+    transition: width 0.3s ease;
+  }
+
+  /* Step Pills Nav */
+  .step-nav {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 10px 16px;
+    max-width: 1120px;
+    margin: 0 auto;
+    scrollbar-width: thin;
+  }
+  .step-pill {
+    flex: 0 0 auto;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .step-pill.active {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  [data-theme="dark"] .step-pill.active { color: #0f172a; }
+  .step-pill.done {
+    border-color: var(--success);
+    color: var(--success);
+    background: var(--success-soft);
+  }
+
+  /* Main Container */
+  main.container {
+    max-width: 1120px;
+    margin: 12px auto 32px;
+    padding: 0 16px;
+  }
+
+  /* Student Info Card */
+  .student-bar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .student-inputs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    flex: 1;
+  }
+  .input-field {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 0.92rem;
+    min-width: 200px;
+  }
+  .input-field:focus {
+    outline: 2px solid var(--primary);
+    border-color: var(--primary);
+  }
+
+  /* Read Aloud Bar */
+  .tts-bar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: var(--shadow);
+  }
+  .tts-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .tts-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: var(--primary-soft);
+    color: var(--primary);
+  }
+  select.voice-select {
+    padding: 5px 8px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 0.82rem;
+    max-width: 210px;
+  }
+  .speed-btn.active {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  [data-theme="dark"] .speed-btn.active { color: #0f172a; }
+
+  /* Exercise Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 18px;
+  }
+  .ex-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+  }
+  .ex-title {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--primary);
+  }
+  .ex-rubric {
+    margin: 6px 0 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+
+  /* Buttons */
+  .btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  [data-theme="dark"] .btn-primary { color: #0f172a; }
+  .btn-primary:hover { background: var(--primary-hover); }
+  .btn-secondary {
+    background: var(--surface-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .btn-secondary:hover { border-color: var(--primary); color: var(--primary); }
+  .btn-accent { background: var(--accent); color: #fff; }
+  .btn-success { background: var(--success); color: #fff; }
+
+  .action-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+
+  /* MCQ Options */
+  .q-block {
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    background: var(--surface-2);
+  }
+  .q-block.correct { border-color: var(--success); background: var(--success-soft); }
+  .q-block.incorrect { border-color: var(--danger); background: var(--danger-soft); }
+  .q-text { font-weight: 700; margin-bottom: 10px; }
+  .opt-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 8px;
+  }
+  .opt-btn {
+    text-align: left;
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+  .opt-btn.selected {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+    font-weight: 700;
+  }
+  .feedback-note {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  /* Process SVG Cards Grid */
+  .stage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 14px;
+  }
+  .stage-card {
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface-2);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: all 0.15s;
+  }
+  .stage-card.correct { border-color: var(--success); background: var(--success-soft); }
+  .stage-card.incorrect { border-color: var(--danger); background: var(--danger-soft); }
+  .stage-svg {
+    width: 100%;
+    max-width: 185px;
+    height: 115px;
+    margin-bottom: 8px;
+  }
+  .stage-caption {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-top: 4px;
+  }
+  .stage-sub {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  /* Word Bank Chips */
+  .word-bank {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+    background: var(--surface-2);
+    border: 1px dashed var(--primary);
+    border-radius: 12px;
+    margin-bottom: 16px;
+  }
+  .chip {
+    padding: 7px 13px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 0.86rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .chip.active-chip {
+    background: var(--primary);
+    color: #fff;
+    transform: scale(1.04);
+  }
+  [data-theme="dark"] .chip.active-chip { color: #0f172a; }
+  .chip.used {
+    opacity: 0.45;
+  }
+  .slot-btn {
+    display: inline-block;
+    min-width: 115px;
+    padding: 4px 10px;
+    margin: 0 4px;
+    border-radius: 8px;
+    border: 2px dashed var(--primary);
+    background: var(--surface);
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 0.88rem;
+    cursor: pointer;
+    text-align: center;
+  }
+  .slot-btn.filled {
+    border-style: solid;
+    background: var(--primary-soft);
+  }
+  .slot-btn.correct { border-color: var(--success); background: var(--success-soft); color: var(--success); }
+  .slot-btn.incorrect { border-color: var(--danger); background: var(--danger-soft); color: var(--danger); }
+
+  /* Split Layout */
+  .split-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 860px) {
+    .split-layout { grid-template-columns: 1fr; }
+  }
+  .ref-panel {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+  }
+  .passage-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+  .tts-sent.speaking {
+    background: var(--accent-soft);
+    border-radius: 4px;
+    padding: 2px 4px;
+  }
+  .irrelevant-hl {
+    background: var(--danger-soft);
+    color: var(--danger);
+    text-decoration: line-through;
+    padding: 1px 4px;
+    border-radius: 4px;
+  }
+
+  /* Paragraph Order Cards (Ex 6) */
+  .para-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    background: var(--surface-2);
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .para-card.correct { border-color: var(--success); background: var(--success-soft); }
+  .para-card.incorrect { border-color: var(--danger); background: var(--danger-soft); }
+  .para-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+  }
+  .pos-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+  }
+  [data-theme="dark"] .pos-badge { color: #0f172a; }
+
+  /* Passive Text Inputs (Ex 8) */
+  .inline-input {
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1.5px solid var(--primary);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.95rem;
+    font-weight: 600;
+    width: 170px;
+    margin: 0 4px;
+  }
+  .inline-input.correct { border-color: var(--success); background: var(--success-soft); }
+  .inline-input.incorrect { border-color: var(--danger); background: var(--danger-soft); }
+
+  /* Ex 10 Writing Studio */
+  .essay-area {
+    width: 100%;
+    min-height: 290px;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.7;
+    resize: vertical;
+  }
+  .essay-area:focus {
+    outline: 2px solid var(--primary);
+    border-color: var(--primary);
+  }
+  .wc-pill {
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.84rem;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .wc-pill.ready {
+    background: var(--success-soft);
+    color: var(--success);
+  }
+  .checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    margin-bottom: 6px;
+    cursor: pointer;
+  }
+
+  /* Results & Telegram Bot Panel */
+  .score-hero {
+    text-align: center;
+    padding: 20px;
+    border-radius: 14px;
+    background: var(--primary-soft);
+    border: 1px solid var(--primary);
+    margin-bottom: 18px;
+  }
+  .score-big {
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: var(--primary);
+    margin: 4px 0;
+  }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 18px;
+    font-size: 0.9rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .bot-box {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 16px;
+  }
+
+  /* Persistent Footer */
+  footer.app-footer {
+    text-align: center;
+    padding: 20px 16px 36px;
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    border-top: 1px solid var(--border);
+    margin-top: 32px;
+  }
+  .tg-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #0088cc;
+    color: #ffffff !important;
+    text-decoration: none;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.84rem;
+    margin-left: 6px;
+  }
+  .tg-pill:hover { opacity: 0.9; }
+
+  @media print {
+    header.topbar, .step-nav, .tts-bar, .action-row, .bot-box, .no-print { display: none !important; }
+    body { background: #fff; color: #000; }
+    .card { box-shadow: none; border: 1px solid #ccc; }
+  }
+</style>
+</head>
+<body>
+
+<div id="webviewBanner" class="webview-banner no-print">
+  <span>💡 Tip: For the best UK voice audio and Word file downloads, tap <strong>⋮ / Share → Open in Chrome or Safari</strong>.</span>
+  <button class="icon-btn" onclick="document.getElementById('webviewBanner').classList.remove('show')">Dismiss</button>
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-title">
+      <span class="badge-unit">MINDSET 1 • UNIT 1</span>
+      <h1>Writing: Describing a Process</h1>
+    </div>
+    <div class="toolbar-controls">
+      <button class="icon-btn" onclick="changeFont(-1)" title="Decrease text size">A-</button>
+      <button class="icon-btn" onclick="changeFont(1)" title="Increase text size">A+</button>
+      <button class="icon-btn" id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
+      <button class="icon-btn" onclick="goStep(10)">📊 Results & Submit</button>
+    </div>
+  </div>
+  <div class="progress-wrap">
+    <div class="progress-meta">
+      <span id="progressLabel">Exercise 1 of 10</span>
+      <span id="liveScoreLabel">Auto-Score: 0 / 49</span>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </div>
+</header>
+
+<nav class="step-nav no-print" id="stepNav"></nav>
+
+<main class="container">
+  <div class="student-bar no-print">
+    <div class="student-inputs">
+      <label for="studentName" style="font-weight:700;font-size:0.9rem;">Student Name:</label>
+      <input type="text" id="studentName" class="input-field" placeholder="Enter your full name..." oninput="saveState()">
+      <span id="savedIndicator" style="font-size:0.8rem;color:var(--success);font-weight:600;">✓ Progress saved locally</span>
+    </div>
+    <button class="icon-btn" onclick="resetAllProgress()" title="Clear all answers">↺ Reset Worksheet</button>
+  </div>
+
+  <!-- UK Read Aloud Bar -->
+  <div class="tts-bar no-print">
+    <div class="tts-group">
+      <span class="tts-badge" id="voiceQualityBadge">UK Read Aloud</span>
+      <select id="voiceSelect" class="voice-select" onchange="selectVoice(this.value)"></select>
+      <button class="icon-btn" onclick="speakCurrentExercise()">▶ Read Aloud</button>
+      <button class="icon-btn" id="pauseBtn" onclick="togglePauseSpeech()">⏸ Pause</button>
+      <button class="icon-btn" onclick="stopSpeech()">⏹ Stop</button>
+    </div>
+    <div class="tts-group">
+      <span style="font-size:0.8rem;color:var(--text-muted);font-weight:600;">Speed:</span>
+      <button class="icon-btn speed-btn" data-rate="0.8" onclick="setRate(0.8)">0.8x</button>
+      <button class="icon-btn speed-btn active" data-rate="1" onclick="setRate(1)">1.0x</button>
+      <button class="icon-btn speed-btn" data-rate="1.15" onclick="setRate(1.15)">1.15x</button>
+    </div>
+  </div>
+
+  <div id="exerciseContainer"></div>
+</main>
+
+<footer class="app-footer">
+  <div>
+    <strong>By Teacher Hassani-Nejad</strong>
+    <a class="tg-pill" href="https://t.me/MohammadJavadH" target="_blank" rel="noopener">✈️ @MohammadJavadH</a>
+  </div>
+  <div style="font-size:0.78rem;margin-top:6px;">Mindset for IELTS Level 1 — Unit 1 Writing Practice App</div>
+</footer>
+
+<script>
+const STORAGE_KEY = 'mindset1_u1_writing_v2';
+
+// Custom Offline SVG Illustrations for Tea (7 stages) and Bananas (7 stages)
+const TEA_SVGS = {
+  1: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#e0f2fe"/><circle cx="42" cy="36" r="20" fill="#facc15"/><g stroke="#facc15" stroke-width="3"><line x1="42" y1="8" x2="42" y2="14"/><line x1="42" y1="58" x2="42" y2="64"/><line x1="14" y1="36" x2="20" y2="36"/><line x1="64" y1="36" x2="70" y2="36"/></g><rect y="92" width="200" height="28" fill="#86efac"/><path d="M85 92 V68 M85 78 L73 68 M85 74 L97 65" stroke="#15803d" stroke-width="3" fill="none"/><path d="M122 92 V62 M122 75 L108 63 M122 70 L136 60" stroke="#15803d" stroke-width="3.5" fill="none"/><path d="M160 92 V56 M160 72 L145 58 M160 66 L175 55" stroke="#15803d" stroke-width="4" fill="none"/><text x="100" y="110" text-anchor="middle" font-size="11" font-weight="bold" fill="#14532d">← 3 years →</text></svg>`,
+  2: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#dcfce7"/><path d="M0 78 Q50 65 100 78 T200 78 V120 H0 Z" fill="#22c55e"/><circle cx="88" cy="40" r="13" fill="#d97706"/><path d="M75 34 Q88 20 102 34 L105 55 H73 Z" fill="#dc2626"/><path d="M72 56 Q88 50 104 56 L112 88 H65 Z" fill="#ea580c"/><ellipse cx="122" cy="60" rx="14" ry="18" transform="rotate(20 122 60)" fill="#ca8a04"/><path d="M68 66 L48 74" stroke="#d97706" stroke-width="5" stroke-linecap="round"/><circle cx="45" cy="74" r="5" fill="#15803d"/></svg>`,
+  3: `<svg viewBox="0 0 200 120" class="stage-svg"><rect x="14" y="14" width="172" height="92" rx="6" fill="#d6d3d1" stroke="#78716c" stroke-width="4"/><path d="M24 24 H176 M24 38 H176 M24 52 H176 M24 66 H176 M24 80 H176 M24 94 H176" stroke="#a8a29e" stroke-width="1"/><ellipse cx="55" cy="40" rx="18" ry="7" transform="rotate(-15 55 40)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/><ellipse cx="110" cy="36" rx="19" ry="7" transform="rotate(12 110 36)" fill="#84cc16" stroke="#15803d" stroke-width="1.5"/><ellipse cx="152" cy="56" rx="16" ry="7" transform="rotate(-25 152 56)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/><ellipse cx="75" cy="78" rx="18" ry="7" transform="rotate(18 75 78)" fill="#a3e635" stroke="#15803d" stroke-width="1.5"/><ellipse cx="132" cy="84" rx="17" ry="7" transform="rotate(-10 132 84)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/></svg>`,
+  4: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#f1f5f9"/><rect x="24" y="28" width="96" height="68" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/><rect x="36" y="42" width="32" height="42" fill="#94a3b8"/><rect x="76" y="42" width="32" height="42" fill="#94a3b8"/><path d="M120 46 L168 78 L160 88 L120 62 Z" fill="#64748b"/><circle cx="174" cy="92" r="3" fill="#15803d"/><circle cx="180" cy="100" r="3" fill="#15803d"/><text x="72" y="21" text-anchor="middle" font-size="11" font-weight="bold" fill="#b91c1c">260°C • 2 hrs</text></svg>`,
+  5: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#fefce8"/><circle cx="48" cy="40" r="16" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><circle cx="72" cy="52" r="16" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><path d="M92 42 Q115 35 125 52" stroke="#16a34a" stroke-width="3.5" fill="none"/><polygon points="122,55 130,54 127,47" fill="#16a34a"/><rect x="112" y="58" width="56" height="44" rx="4" fill="#dc2626"/><polygon points="112,58 140,46 168,58" fill="#fca5a5"/><polygon points="130,74 146,68 142,84" fill="#4ade80"/></svg>`,
+  6: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#f8fafc"/><rect x="18" y="34" width="106" height="54" rx="4" fill="#334155"/><path d="M124 48 H158 L174 66 V88 H124 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/><rect x="142" y="53" width="18" height="13" fill="#38bdf8"/><circle cx="46" cy="92" r="11" fill="#0f172a"/><circle cx="46" cy="92" r="5" fill="#94a3b8"/><circle cx="150" cy="92" r="11" fill="#0f172a"/><circle cx="150" cy="92" r="5" fill="#94a3b8"/><line x1="10" y1="104" x2="190" y2="104" stroke="#64748b" stroke-width="3"/></svg>`,
+  7: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#f0fdf4"/><polygon points="52,48 148,48 136,102 64,102" fill="#16a34a"/><rect x="68" y="28" width="34" height="36" transform="rotate(-12 68 28)" fill="#dc2626"/><rect x="102" y="30" width="34" height="36" transform="rotate(10 102 30)" fill="#ef4444"/><path d="M74 48 Q100 18 126 48" stroke="#334155" stroke-width="4" fill="none"/><line x1="68" y1="62" x2="132" y2="62" stroke="#dcfce7" stroke-width="2"/><line x1="70" y1="76" x2="130" y2="76" stroke="#dcfce7" stroke-width="2"/></svg>`
+};
+
+const BANANA_SVGS = {
+  1: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#ecfdf5"/><circle cx="42" cy="36" r="18" fill="#facc15"/><rect x="115" y="56" width="10" height="48" fill="#92400e"/><path d="M120 56 Q92 34 78 52 Q100 54 120 58" fill="#16a34a"/><path d="M120 56 Q148 34 162 52 Q140 54 120 58" fill="#16a34a"/><path d="M120 56 Q96 22 86 36 Q106 44 120 56" fill="#22c55e"/><path d="M120 56 Q144 22 154 36 Q134 44 120 56" fill="#22c55e"/><text x="100" y="114" text-anchor="middle" font-size="10" font-weight="bold" fill="#065f46">9m–1yr • 25–30°C & rain</text></svg>`,
+  2: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#f0fdf4"/><circle cx="78" cy="44" r="14" fill="#92400e"/><path d="M56 62 H100 L108 106 H48 Z" fill="#7c2d12"/><path d="M122 28 Q145 48 128 74 Q112 52 122 28 Z" fill="#4ade80" stroke="#15803d" stroke-width="2"/><path d="M132 32 Q155 52 138 78" stroke="#15803d" stroke-width="3" fill="none"/><line x1="92" y1="74" x2="122" y2="56" stroke="#cbd5e1" stroke-width="4"/><text x="100" y="115" text-anchor="middle" font-size="10" font-weight="bold" fill="#14532d">Bananas still green</text></svg>`,
+  3: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#f8fafc"/><circle cx="64" cy="36" r="11" fill="#92400e"/><rect x="54" y="22" width="20" height="7" fill="#fff"/><rect x="50" y="48" width="28" height="36" fill="#facc15"/><circle cx="134" cy="36" r="11" fill="#92400e"/><rect x="124" y="22" width="20" height="7" fill="#fff"/><rect x="120" y="48" width="28" height="36" fill="#facc15"/><rect x="26" y="82" width="148" height="10" fill="#64748b"/><path d="M44 76 Q58 66 70 76" stroke="#22c55e" stroke-width="5" fill="none"/><path d="M88 76 Q102 66 114 76" stroke="#22c55e" stroke-width="5" fill="none"/><path d="M132 76 Q146 66 158 76" stroke="#78350f" stroke-width="5" fill="none"/><text x="100" y="112" text-anchor="middle" font-size="10" font-weight="bold" fill="#1e293b">Good kept / bad thrown away</text></svg>`,
+  4: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#e0f2fe"/><rect y="84" width="200" height="36" fill="#0284c7"/><polygon points="22,64 136,64 122,86 32,86" fill="#334155"/><rect x="40" y="46" width="24" height="18" fill="#ea580c"/><rect x="66" y="46" width="24" height="18" fill="#16a34a"/><rect x="92" y="46" width="24" height="18" fill="#eab308"/><path d="M154 84 V26 H124" stroke="#dc2626" stroke-width="3.5" fill="none"/><text x="100" y="112" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">13.3°C in fridges</text></svg>`,
+  5: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#fefce8"/><rect x="20" y="24" width="44" height="72" fill="#facc15" stroke="#ca8a04" stroke-width="2"/><rect x="78" y="24" width="44" height="72" fill="#1e293b" stroke="#ca8a04" stroke-width="2"/><rect x="136" y="24" width="44" height="72" fill="#facc15" stroke="#ca8a04" stroke-width="2"/><path d="M88 44 Q100 36 112 44" stroke="#facc15" stroke-width="4" fill="none"/><path d="M88 62 Q100 54 112 62" stroke="#facc15" stroke-width="4" fill="none"/><path d="M88 80 Q100 72 112 80" stroke="#facc15" stroke-width="4" fill="none"/><text x="100" y="112" text-anchor="middle" font-size="10" font-weight="bold" fill="#854d0e">Special rooms (turn yellow)</text></svg>`,
+  6: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#f8fafc"/><rect x="18" y="34" width="106" height="54" rx="4" fill="#334155"/><path d="M124 48 H158 L174 66 V88 H124 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/><rect x="142" y="53" width="18" height="13" fill="#38bdf8"/><circle cx="46" cy="92" r="11" fill="#0f172a"/><circle cx="150" cy="92" r="11" fill="#0f172a"/><text x="100" y="114" text-anchor="middle" font-size="10" font-weight="bold" fill="#1e293b">Delivered to supermarkets</text></svg>`,
+  7: `<svg viewBox="0 0 200 120" class="stage-svg"><rect width="200" height="120" rx="10" fill="#fefce8"/><polygon points="52,48 148,48 136,102 64,102" fill="#16a34a"/><path d="M68 46 Q84 22 104 42" stroke="#facc15" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M76 48 Q92 26 112 45" stroke="#eab308" stroke-width="7" stroke-linecap="round" fill="none"/><rect x="108" y="28" width="26" height="24" transform="rotate(12 108 28)" fill="#dc2626"/><text x="100" y="114" text-anchor="middle" font-size="10" font-weight="bold" fill="#14532d">Customer buys bananas</text></svg>`
+};
+
+// Worksheet Data
+const EX1_QUESTIONS = [
+  { q: "1. How many minutes should you take to complete IELTS Writing Task 1?", opts: ["10", "20", "30", "40"], ans: 1, exp: "IELTS recommends spending about 20 minutes on Task 1 (and 40 minutes on Task 2)." },
+  { q: "2. How many words should you write for IELTS Writing Task 1?", opts: ["75", "100", "150", "250"], ans: 2, exp: "You must write at least 150 words for Task 1 (250 words is for Task 2)." },
+  { q: "3. In Academic IELTS Writing Task 1 you might have to write:", opts: ["a report", "an essay", "a story", "a letter"], ans: 0, exp: "Academic Writing Task 1 requires a factual report describing visual information." },
+  { q: "4. In Academic IELTS Writing Task 1 you might describe:", opts: ["a chart", "a line graph", "a table", "all of them"], ans: 3, exp: "Task 1 can feature bar/pie charts, line graphs, tables, maps, or process diagrams." },
+  { q: "5. The diagram might describe:", opts: ["a process", "an object", "an event", "all of them"], ans: 3, exp: "Diagrams in Task 1 can illustrate a manufacturing/natural process, how an object works, or an event." }
+];
+
+// Shuffled order for Ex 2 so students actively sequence stages 1-7
+const EX2_CARDS = [
+  { id: "c1", stage: 3, label: "Leaves spread out on a drying tray" },
+  { id: "c2", stage: 6, label: "Delivery lorry driving to supermarket" },
+  { id: "c3", stage: 1, label: "Sun shining on young tea plants (3 years)" },
+  { id: "c4", stage: 7, label: "Shopping basket with boxes of tea" },
+  { id: "c5", stage: 4, label: "Industrial drying machine (260°C)" },
+  { id: "c6", stage: 2, label: "Worker picking tea leaves by hand" },
+  { id: "c7", stage: 5, label: "Teabags packed into red boxes" }
+];
+
+const EX3_WORDS = ["3 years", "by hand", "indoors", "260 degrees", "in boxes", "supermarket", "tea"];
+const EX3_ITEMS = [
+  { stage: 1, title: "Growing stage", before: "Grown for", after: "", ans: "3 years" },
+  { stage: 2, title: "Picking stage", before: "Picked", after: "", ans: "by hand" },
+  { stage: 3, title: "Resting stage", before: "Left to rest (outdoors or", after: ")", ans: "indoors" },
+  { stage: 4, title: "Drying stage", before: "Dried at", after: "for two hours", ans: "260 degrees" },
+  { stage: 5, title: "Packing stage", before: "Teabags packed", after: "", ans: "in boxes" },
+  { stage: 6, title: "Delivery stage", before: "Delivered to", after: "", ans: "supermarket" },
+  { stage: 7, title: "Shopping stage", before: "Customer buys", after: "", ans: "tea" }
+];
+
+const EX4_ITEMS = [
+  { text: "1. Sun shining a lot.", ans: false, exp: "Visual decoration only — the diagram does not state weather intensity." },
+  { text: "2. Tea grows for three years.", ans: true, exp: "Key time duration explicitly labelled in Stage 1." },
+  { text: "3. Person picking tea is female.", ans: false, exp: "Irrelevant visual detail — focus on the action (picked by hand), not the worker's gender." },
+  { text: "4. Tea picked by hand.", ans: true, exp: "Important method detail labelled in Stage 2." },
+  { text: "5. Tea left to rest outdoors or indoors.", ans: true, exp: "Important location detail labelled in Stage 3." },
+  { text: "6. Round machine has open lid.", ans: false, exp: "Minor artistic detail of the drawing, not process data." },
+  { text: "7. Tea in drying machine for two hours.", ans: true, exp: "Important duration labelled in Stage 4." },
+  { text: "8. Tea is dried at 260°C.", ans: true, exp: "Important temperature specification labelled in Stage 4." },
+  { text: "9. Put in box at packaging stage.", ans: true, exp: "Core step in Stage 5." },
+  { text: "10. Delivered to supermarket.", ans: true, exp: "Core distribution step in Stage 6." },
+  { text: "11. Tea is finally bought by customers.", ans: true, exp: "Final stage of the diagram (Stage 7)." }
+];
+
+const EX5_SAMPLE = [
+  { text: "The diagram explains how tea is produced before it is sold in supermarkets.", bad: false },
+  { text: "Supermarkets in my country sell a lot of tea.", bad: true },
+  { text: "It shows several stages of production from the growing and picking stages to when lorries deliver the tea to supermarkets and when customers buy it while they are shopping.", bad: false },
+  { text: "There are seven main stages between the tea being planted and being bought.", bad: false },
+  { text: "First of all, the tea is grown for three years when it is picked by hand.", bad: false },
+  { text: "After that, the tea is left to rest either outdoors or indoors.", bad: false },
+  { text: "After this comes the packaging stage.", bad: false },
+  { text: "The dried tea is made into teabags and the teabags are put into boxes.", bad: false },
+  { text: "The boxes are then packed into lorries.", bad: false },
+  { text: "The lorries are very big.", bad: true },
+  { text: "The lorries deliver the tea to the supermarkets.", bad: false },
+  { text: "Tea is a healthy drink.", bad: true }
+];
+
+const EX5_QUESTIONS = [
+  { q: "1. Has the student used all of the important information?", ans: 1, exp: "No — the student completely skipped Stage 4 (the Drying stage at 260°C for two hours)." },
+  { q: "2. Has the student given his or her own opinion or used any information that is not important?", ans: 0, exp: "Yes — 'Supermarkets in my country sell a lot of tea', 'The lorries are very big', and 'Tea is a healthy drink' are outside opinions/irrelevant details." },
+  { q: "3. Is the report long enough?", ans: 1, exp: "No — it is only 128 words, falling short of the 150-word minimum for IELTS Task 1." }
+];
+
+// Ex 6 paragraphs (corrected duplicate typo from PDF so all 4 model paragraphs are present)
+const EX6_PARAS = [
+  { id: "p1", correctOrder: 3, text: "First of all, the tea is grown for three years when it is picked by hand. After that, the tea is left to rest either outdoors or indoors. Next, it is put in a drying machine where it is dried for two hours. The temperature during this stage of the process should be just over 260°C." },
+  { id: "p2", correctOrder: 1, text: "The diagram explains how tea is produced before it is sold in supermarkets." },
+  { id: "p3", correctOrder: 4, text: "After this comes the packaging stage. The dried tea is made into teabags and the teabags are put into boxes. The boxes are then packed into lorries. The lorries deliver the tea to the supermarkets. Finally, customers buy the tea when they are shopping." },
+  { id: "p4", correctOrder: 2, text: "It shows several stages of production from the growing and picking stages to when lorries deliver the tea to supermarkets and when customers buy it while they are shopping. There are seven main stages between the tea being planted and being bought." }
+];
+
+const EX7_SENTENCES = [
+  { num: 1, stage: 1, text: "First of all, the tea is grown for three years." },
+  { num: 2, stage: 2, text: "Then it is picked by hand." },
+  { num: 3, stage: 3, text: "After that, the tea is left to rest either outdoors or indoors." },
+  { num: 4, stage: 4, text: "Next, it is put in a drying machine where it is dried for two hours. The temperature during this stage of the process should be just over 260°C." },
+  { num: 5, stage: 5, text: "After this comes the packaging stage. The dried tea is made into teabags and the teabags are put into boxes." },
+  { num: 6, stage: 6, text: "The boxes are then packed into lorries. The lorries deliver the tea to the supermarkets." },
+  { num: 7, stage: 7, text: "Finally, customers buy the tea when they are shopping." }
+];
+
+const EX8_ITEMS = [
+  { num: 1, active: "Workers pick the tea by hand.", before: "The tea", after: "by hand.", ans: ["is picked"] },
+  { num: 2, active: "Workers keep the good oranges.", before: "The good oranges", after: ".", ans: ["are kept"] },
+  { num: 3, active: "Workers ship the coffee in fridges.", before: "The coffee", after: "in fridges.", ans: ["is shipped"] },
+  { num: 4, active: "Workers pack the apples into lorries.", before: "The apples", after: "into lorries.", ans: ["are packed"] },
+  { num: 5, active: "The lorries deliver the rice to the supermarket.", before: "The rice", after: "to the supermarket.", ans: ["is delivered"] },
+  { num: 6, active: "Customers buy the chocolate in the supermarket.", before: "The chocolate", after: "in the supermarket.", ans: ["is bought"] }
+];
+
+const EX9_LABELS = [
+  "Growing Stage", "Picking Stage", "Checking Stage", "Shipping Stage",
+  "Resting Stage", "Delivery Stage", "Buying Stage"
+];
+
+const BANANA_MODEL_ANSWER = `The diagram illustrates the seven-stage process by which bananas are grown, harvested, and prepared for sale in supermarkets.
+
+Overall, the linear process begins with cultivating banana trees for up to a year in warm, rainy conditions and concludes when the ripened yellow fruit is purchased by customers in supermarkets.
+
+First of all, bananas are grown for nine months to one year in a warm climate with temperatures between 25°C and 30°C and plenty of rain. Once they reach maturity, the bananas are picked while they are still green. Next, during the checking stage, workers inspect the fruit so that the good bananas are kept while the bad ones are thrown away.
+
+After this, the selected green bananas are shipped in refrigerated containers at 13.3°C. Following transportation, they are placed in special resting rooms where they gradually ripen and turn yellow. Finally, the yellow bananas are delivered by lorry to supermarkets, where they are bought by customers.`;
+
+// App State
+let state = {
+  step: 0,
+  studentName: "",
+  theme: "light",
+  fontSize: 16,
+  startTime: Date.now(),
+  checked: {},
+  ex1: {},
+  ex2: {},
+  ex3: {},
+  ex4: {},
+  ex5: {},
+  ex6Order: ["p1", "p2", "p3", "p4"],
+  ex7: {},
+  ex8: {},
+  ex9: {},
+  ex10Text: "",
+  ex10Checks: [false, false, false, false, false],
+  ex10ModelShown: false
+};
+
+let activeChip = null;
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      state = { ...state, ...parsed };
+    }
+  } catch (e) {}
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.documentElement.style.setProperty("--base-font", state.fontSize + "px");
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️ Light" : "🌙 Dark";
+  document.getElementById("studentName").value = state.studentName || "";
+}
+
+function saveState() {
+  state.studentName = document.getElementById("studentName").value;
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    const ind = document.getElementById("savedIndicator");
+    if (ind) {
+      ind.textContent = "✓ Saved";
+      setTimeout(() => { ind.textContent = "✓ Progress saved locally"; }, 1200);
+    }
+  } catch (e) {}
+  updateProgress();
+}
+
+function resetAllProgress() {
+  if (!confirm("Reset all your answers and writing draft for this unit?")) return;
+  localStorage.removeItem(STORAGE_KEY);
+  location.reload();
+}
+
+function toggleTheme() {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️ Light" : "🌙 Dark";
+  saveState();
+}
+
+function changeFont(delta) {
+  state.fontSize = Math.min(21, Math.max(14, state.fontSize + delta));
+  document.documentElement.style.setProperty("--base-font", state.fontSize + "px");
+  saveState();
+}
+
+// WebView detection
+(function detectWebView() {
+  const ua = navigator.userAgent || "";
+  if (/Telegram|Instagram|FBAN|FBAV|WhatsApp|wv/i.test(ua)) {
+    document.getElementById("webviewBanner").classList.add("show");
+  }
+})();
+
+// UK Read Aloud Engine
+let voices = [];
+let selectedVoiceURI = "";
+let speechRate = 1.0;
+let speechQueue = [];
+let speechIndex = 0;
+let isPaused = false;
+
+function loadVoices() {
+  if (!("speechSynthesis" in window)) return;
+  const all = speechSynthesis.getVoices();
+  if (!all.length) return;
+
+  const rankVoice = (v) => {
+    const n = (v.name || "").toLowerCase();
+    const l = (v.lang || "").toLowerCase();
+    if (l.includes("en-gb") || l.includes("en_gb")) {
+      if (n.includes("natural") || n.includes("sonia") || n.includes("libby") || n.includes("ryan") || n.includes("thomas")) return 1;
+      if (n.includes("daniel") || n.includes("martha") || n.includes("serena") || n.includes("enhanced")) return 2;
+      if (n.includes("google uk")) return 3;
+      return 4;
+    }
+    if (l.startsWith("en")) return 5;
+    return 9;
+  };
+
+  voices = all.filter(v => (v.lang || "").toLowerCase().startsWith("en")).sort((a, b) => rankVoice(a) - rankVoice(b));
+  const sel = document.getElementById("voiceSelect");
+  if (!sel) return;
+  sel.innerHTML = voices.map(v => `<option value="${v.voiceURI}">${v.name} (${v.lang})</option>`).join("");
+  if (voices.length) {
+    if (!selectedVoiceURI || !voices.some(v => v.voiceURI === selectedVoiceURI)) {
+      selectedVoiceURI = voices[0].voiceURI;
+    }
+    sel.value = selectedVoiceURI;
+    const topRank = rankVoice(voices[0]);
+    document.getElementById("voiceQualityBadge").textContent = topRank <= 2 ? "★ Natural UK" : (topRank <= 4 ? "UK Voice" : "EN Voice");
+  }
+}
+
+if ("speechSynthesis" in window) {
+  loadVoices();
+  speechSynthesis.onvoiceschanged = loadVoices;
+}
+
+function selectVoice(uri) {
+  selectedVoiceURI = uri;
+}
+
+function setRate(r) {
+  speechRate = r;
+  document.querySelectorAll(".speed-btn").forEach(b => {
+    b.classList.toggle("active", parseFloat(b.dataset.rate) === r);
+  });
+}
+
+function stopSpeech() {
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  speechQueue = [];
+  speechIndex = 0;
+  isPaused = false;
+  document.getElementById("pauseBtn").textContent = "⏸ Pause";
+  document.querySelectorAll(".tts-sent").forEach(el => el.classList.remove("speaking"));
+}
+
+function speakSentences(items) {
+  if (!("speechSynthesis" in window)) return;
+  stopSpeech();
+  speechQueue = items;
+  speechIndex = 0;
+  playNextSentence();
+}
+
+function playNextSentence() {
+  if (speechIndex >= speechQueue.length) {
+    stopSpeech();
+    return;
+  }
+  const item = speechQueue[speechIndex];
+  document.querySelectorAll(".tts-sent").forEach(el => el.classList.remove("speaking"));
+  if (item.elId) {
+    const el = document.getElementById(item.elId);
+    if (el) el.classList.add("speaking");
+  }
+  const u = new SpeechSynthesisUtterance(item.text);
+  const v = voices.find(x => x.voiceURI === selectedVoiceURI);
+  if (v) u.voice = v;
+  u.lang = "en-GB";
+  u.rate = speechRate;
+  u.onend = () => {
+    if (!isPaused) {
+      speechIndex++;
+      playNextSentence();
+    }
+  };
+  speechSynthesis.speak(u);
+}
+
+function togglePauseSpeech() {
+  if (!("speechSynthesis" in window) || !speechQueue.length) return;
+  if (!isPaused) {
+    isPaused = true;
+    speechSynthesis.cancel();
+    document.getElementById("pauseBtn").textContent = "▶ Resume";
+  } else {
+    isPaused = false;
+    document.getElementById("pauseBtn").textContent = "⏸ Pause";
+    playNextSentence();
+  }
+}
+
+function speakCurrentExercise() {
+  const s = state.step;
+  if (s === 4) {
+    speakSentences(EX5_SAMPLE.map((x, i) => ({ text: x.text, elId: "ex5s_" + i })));
+  } else if (s === 5) {
+    speakSentences(state.ex6Order.map((pid, i) => {
+      const p = EX6_PARAS.find(x => x.id === pid);
+      return { text: p.text, elId: "ex6p_" + i };
+    }));
+  } else if (s === 6) {
+    speakSentences(EX7_SENTENCES.map((x, i) => ({ text: x.text, elId: "ex7s_" + i })));
+  } else if (s === 7) {
+    speakSentences(EX8_ITEMS.map((x, i) => ({ text: `${x.active} Passive: ${x.before} ${x.ans[0]} ${x.after}`, elId: "ex8s_" + i })));
+  } else if (s === 9) {
+    const txt = (state.ex10Text || "").trim() || BANANA_MODEL_ANSWER;
+    const sents = txt.match(/[^.!?]+[.!?]+/g) || [txt];
+    speakSentences(sents.map(t => ({ text: t.trim() })));
+  } else {
+    const title = document.querySelector(".ex-title")?.textContent || "";
+    const rubric = document.querySelector(".ex-rubric")?.textContent || "";
+    speakSentences([{ text: title + ". " + rubric }]);
+  }
+}
+
+// Scoring Computation
+function computeScores() {
+  let s1 = 0;
+  EX1_QUESTIONS.forEach((q, i) => { if (state.ex1[i] === q.ans) s1++; });
+
+  let s2 = 0;
+  EX2_CARDS.forEach(c => { if (Number(state.ex2[c.id]) === c.stage) s2++; });
+
+  let s3 = 0;
+  EX3_ITEMS.forEach((it, i) => { if (state.ex3[i] === it.ans) s3++; });
+
+  let s4 = 0;
+  EX4_ITEMS.forEach((it, i) => { if (state.ex4[i] === it.ans) s4++; });
+
+  let s5 = 0;
+  EX5_QUESTIONS.forEach((q, i) => { if (state.ex5[i] === q.ans) s5++; });
+
+  let s6 = 0;
+  state.ex6Order.forEach((pid, idx) => {
+    const p = EX6_PARAS.find(x => x.id === pid);
+    if (p && p.correctOrder === idx + 1) s6++;
+  });
+
+  let s7 = 0;
+  EX7_SENTENCES.forEach((it, i) => { if (Number(state.ex7[i]) === it.stage) s7++; });
+
+  let s8 = 0;
+  EX8_ITEMS.forEach((it, i) => {
+    const val = (state.ex8[i] || "").trim().toLowerCase().replace(/\s+/g, " ");
+    if (it.ans.includes(val)) s8++;
+  });
+
+  let s9 = 0;
+  for (let i = 1; i <= 7; i++) {
+    if (state.ex9[i] === EX9_LABELS[i - 1]) s9++;
+  }
+
+  const breakdown = [
+    { name: "Ex 1: Task 1 Basics", score: s1, total: 5 },
+    { name: "Ex 2: Tea Stages Order", score: s2, total: 7 },
+    { name: "Ex 3: Tea Diagram Gaps", score: s3, total: 7 },
+    { name: "Ex 4: Important vs. Not Important", score: s4, total: 11 },
+    { name: "Ex 5: Evaluate Sample Report", score: s5, total: 3 },
+    { name: "Ex 6: Paragraph Order", score: s6, total: 4 },
+    { name: "Ex 7: Match Pictures & Sentences", score: s7, total: 7 },
+    { name: "Ex 8: Present Simple Passive", score: s8, total: 6 },
+    { name: "Ex 9: Banana Process Labels", score: s9, total: 7 }
+  ];
+  const earned = breakdown.reduce((a, b) => a + b.score, 0);
+  const total = breakdown.reduce((a, b) => a + b.total, 0);
+  return { breakdown, earned, total };
+}
+
+function updateProgress() {
+  const { earned, total } = computeScores();
+  document.getElementById("liveScoreLabel").textContent = `Auto-Score: ${earned} / ${total}`;
+  const stepNum = Math.min(state.step + 1, 10);
+  document.getElementById("progressLabel").textContent = state.step < 10 ? `Exercise ${stepNum} of 10` : "Results & Telegram Submission";
+  document.getElementById("progressFill").style.width = ((Math.min(state.step + 1, 10) / 10) * 100) + "%";
+
+  const nav = document.getElementById("stepNav");
+  const labels = ["Ex 1", "Ex 2", "Ex 3", "Ex 4", "Ex 5", "Ex 6", "Ex 7", "Ex 8", "Ex 9", "Ex 10 (Write)", "📊 Results"];
+  nav.innerHTML = labels.map((lbl, idx) => {
+    const isDone = state.checked[idx] || (idx === 9 && countWords(state.ex10Text) >= 150);
+    return `<button class="step-pill ${state.step === idx ? 'active' : ''} ${isDone ? 'done' : ''}" onclick="goStep(${idx})">${lbl}</button>`;
+  }).join("");
+}
+
+function goStep(idx) {
+  stopSpeech();
+  activeChip = null;
+  state.step = idx;
+  saveState();
+  renderExercise();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function checkExercise(idx) {
+  state.checked[idx] = true;
+  saveState();
+  renderExercise();
+}
+
+function countWords(txt) {
+  const m = (txt || "").trim().match(/\b[\w'’-]+\b/g);
+  return m ? m.length : 0;
+}
+
+// Render Exercises
+function renderExercise() {
+  const box = document.getElementById("exerciseContainer");
+  const s = state.step;
+  const isChk = !!state.checked[s];
+
+  if (s === 0) {
+    box.innerHTML = `
+      <div class="card">
+        <div class="ex-header">
+          <div>
+            <h2 class="ex-title">Unit 1: Exercise 1 — IELTS Writing Task 1 Basics</h2>
+            <p class="ex-rubric">Choose the correct answers to the questions.</p>
+          </div>
+        </div>
+        ${EX1_QUESTIONS.map((q, qi) => {
+          const picked = state.ex1[qi];
+          const cls = isChk ? (picked === q.ans ? "correct" : "incorrect") : "";
+          return `
+            <div class="q-block ${cls}">
+              <div class="q-text">${q.q}</div>
+              <div class="opt-grid">
+                ${q.opts.map((opt, oi) => `
+                  <button class="opt-btn ${picked === oi ? 'selected' : ''}" onclick="state.ex1[${qi}]=${oi};saveState();renderExercise();">${opt}</button>
+                `).join("")}
+              </div>
+              ${isChk ? `<div class="feedback-note">${picked === q.ans ? '✓ Correct!' : '✗ Correct answer: ' + q.opts[q.ans]} — ${q.exp}</div>` : ""}
+            </div>
+          `;
+        }).join("")}
+        ${renderFooterNav(0, true)}
+      </div>`;
+  } else if (s === 1) {
+    box.innerHTML = `
+      <div class="card">
+        <div class="ex-header">
+          <div>
+            <h2 class="ex-title">Unit 1: Exercise 2 — Order the Tea Production Stages</h2>
+            <p class="ex-rubric">Look at the pictures showing the process of producing tea for selling in a supermarket. Select the stage number (1–7) for each picture.</p>
+          </div>
+        </div>
+        <div class="stage-grid">
+          ${EX2_CARDS.map(c => {
+            const val = state.ex2[c.id] || "";
+            const cls = isChk ? (Number(val) === c.stage ? "correct" : "incorrect") : "";
+            return `
+              <div class="stage-card ${cls}">
+                ${TEA_SVGS[c.stage]}
+                <div class="stage-caption">${c.label}</div>
+                <div style="margin-top:8px;">
+                  <select class="voice-select" onchange="state.ex2['${c.id}']=this.value;saveState();renderExercise();">
+                    <option value="">Stage #...</option>
+                    ${[1,2,3,4,5,6,7].map(n => `<option value="${n}" ${Number(val)===n?'selected':''}>Stage ${n}</option>`).join("")}
+                  </select>
+                </div>
+                ${isChk ? `<div class="feedback-note">${Number(val)===c.stage ? '✓ Stage ' + c.stage : '✗ Answer: Stage ' + c.stage}</div>` : ""}
+              </div>
+            `;
+          }).join("")}
+        </div>
+        ${renderFooterNav(1, true)}
+      </div>`;
+  } else if (s === 2) {
+    const usedWords = Object.values(state.ex3);
+    box.innerHTML = `
+      <div class="card">
+        <div class="ex-header">
+          <div>
+            <h2 class="ex-title">Unit 1: Exercise 3 — Complete the Tea Process Diagram</h2>
+            <p class="ex-rubric">Tap a word from the box, then tap a blank space in the diagram to place it (or tap a filled blank to clear it).</p>
+          </div>
+        </div>
+        <div class="word-bank">
+          ${EX3_WORDS.map(w => `
+            <button class="chip ${activeChip === w ? 'active-chip' : ''} ${usedWords.includes(w) ? 'used' : ''}" onclick="activeChip = (activeChip === '${w}' ? null : '${w}'); renderExercise();">${w}</button>
+          `).join("")}
+        </div>
+        <div class="stage-grid">
+          ${EX3_ITEMS.map((it, idx) => {
+            const val = state.ex3[idx] || "";
+            const slotCls = isChk ? (val === it.ans ? "correct" : "incorrect") : (val ? "filled" : "");
+            return `
+              <div class="stage-card">
+                <div style="font-weight:700;color:var(--primary);margin-bottom:6px;">${it.stage}. ${it.title}</div>
+                ${TEA_SVGS[it.stage]}
+                <div class="stage-caption" style="margin-top:8px;">
+                  ${it.before}
+                  <button class="slot-btn ${slotCls}" onclick="placeEx3(${idx})">${val || 'tap to place'}</button>
+                  ${it.after}
+                </div>
+                ${isChk && val !== it.ans ? `<div class="feedback-note" style="color:var(--danger);">✓ ${it.ans}</div>` : ""}
+              </div>
+            `;
+          }).join("")}
+        </div>
+        ${renderFooterNav(2, true)}
+      </div>`;
+  } else if (s === 3) {
+    box.innerHTML = `
+      <div class="card">
+        <div class="ex-header">
+          <div>
+            <h2 class="ex-title">Unit 1: Exercise 4 — Important vs. Not Important Information</h2>
+            <p class="ex-rubric">In IELTS Writing Task 1, include only key facts from the diagram — never personal opinions or minor visual details. Decide whether each note is Important or Not important.</p>
+          </div>
+        </div>
+        ${EX4_ITEMS.map((it, idx) => {
+          const val = state.ex4[idx];
+          const cls = isChk ? (val === it.ans ? "correct" : "incorrect") : "";
+          return `
+            <div class="q-block ${cls}" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+              <div style="flex:1;min-width:220px;">
+                <div style="font-weight:600;">${it.text}</div>
+                ${isChk ? `<div class="feedback-note">${val === it.ans ? '✓' : '✗'} ${it.exp}</div>` : ""}
+              </div>
+              <div style="display:flex;gap:8px;">
+                <button class="opt-btn ${val === true ? 'selected' : ''}" onclick="state.ex4[${idx}]=true;saveState();renderExercise();">Important</button>
+                <button class="opt-btn ${val === false ? 'selected' : ''}" onclick="state.ex4[${idx}]=false;saveState();renderExercise();">Not important</button>
+              </div>
+            </div>
+          `;
+        }).join("")}
+        ${renderFooterNav(3, true)}
+      </div>`;
+  } else if (s === 4) {
+    const wc = countWords(EX5_SAMPLE.map(x => x.text).join(" "));
+    box.innerHTML = `
+      <div class="card">
+        <div class="ex-header">
+          <div>
+            <h2 class="ex-title">Unit 1: Exercise 5 — Evaluate a Student's Report</h2>
+            <p class="ex-rubric">Read the student's report on the tea production diagram and answer the three evaluation questions.</p>
+          </div>
+        </div>
+        <div class="split-layout">
+          <div class="ref-panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <strong>Student Sample Report</strong>
+              ${isChk ? `<span class="wc-pill">Word count: ${wc} / 150 words</span>` : `<span style="font-size:0.8rem;color:var(--text-muted);">Tap Read Aloud above to listen</span>`}
+            </div>
+            <div class="passage-box no-copy">
+              ${EX5_SAMPLE.map((sent, i) => `<span id="ex5s_${i}" class="tts-sent ${isChk && sent.bad ? 'irrelevant-hl' : ''}">${sent.text} </span>`).join("")}
+            </div>
+            ${isChk ? `<div style="font-size:0.82rem;color:var(--danger);margin-top:8px;font-weight:600;">Red strikethrough = personal opinion or unimportant detail. Notice Stage 4 (Drying at 260°C) is also missing!</div>` : ""}
+          </div>
+          <div>
+            ${EX5_QUESTIONS.map((q, qi) => {
+              const picked = state.ex5[qi];
+              const cls = isChk ? (picked === q.ans ? "correct" : "incorrect") : "";
+              return `
+                <div class="q-block ${cls}">
+                  <div class="q-text">${q.q}</div>
+                  <div class="opt-grid">
+                    <button class="opt-btn ${picked === 0 ? 'selected' : ''}" onclick="state.ex5[${qi}]=0;saveState();renderExercise();">Yes</button>
+                    <button class="opt-btn ${picked === 1 ? 'selected' : ''}" onclick="state.ex5[${qi}]=1;saveState();renderExercise();">No</button>
+                  </div>
+                  ${isChk ? `<div class="feedback-note">${picked === q.ans ? '✓' : '✗'} ${q.exp}</div>` : ""}
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+        ${renderFooterNav(4, true)}
+      </div>`;
+  } else if (s === 5) {
+    box.innerHTML = `
+      <div class="card">
+        <div class="ex-header">
+          <div>
+            <h2 class="ex-title">Unit 1: Exercise 6 — Put the Paragraphs in Order</h2>
+            <p class="ex-rubric">Arrange the four paragraphs (1–4) using the ↑ / ↓ buttons to form a complete, logical Task 1 report.</p>
+          </div>
+        </div>
+        ${state.ex6Order.map((pid, idx) => {
+          const p = EX6_PARAS.find(x => x.id === pid);
+          const isOk = p.correctOrder === idx + 1;
+          const cls = isChk ? (isOk ? "correct" : "incorrect") : "";
+          return `
+            <div class="para-card ${cls}" id="ex6p_${idx}">
+              <div class="para-controls">
+                <span class="pos-badge">${idx + 1}</span>
+                <button class="icon-btn" ${idx === 0 ? 'disabled' : ''} onclick="movePara(${idx}, -1)">↑</button>
+                <button class="icon-btn" ${idx === 3 ? 'disabled' : ''} onclick="movePara(${idx}, 1)">↓</button>
+              </div>
+              <div style="flex:1;">
+                <div class="no-copy">${p.text}</div>
+                ${isChk ? `<div class="feedback-note">${isOk ? '✓ Correct position (Paragraph ' + p.correctOrder + ')' : '✗ Should be Paragraph ' + p.correctOrder}</div>` : ""}
+              </div>
+            </div>
+          `;
+        }).join("")}
+        ${renderFooterNav(5, true)}
+      </div>`;
+  } else if (s === 6) {
+    box.innerHTML = `
+      <div class="card">
+        <div class="ex-header">
+          <div>
+            <h2 class="ex-title">Unit 1: Exercise 7 — Match Pictures with Process Sentences</h2>
+            <p class="ex-rubric">Match each sentence (1–7) with the corresponding stage picture from the tea production diagram.</p>
+          </div>
+        </div>
+        <div class="stage-grid" style="margin-bottom:18px;">
+          ${[1,2,3,4,5,6,7].map(n => `
+            <div class="stage-card" style="padding:8px;">
+              <strong style="color:var(--primary);font-size:0.85rem;">Picture ${n}</strong>
+              ${TEA_SVGS[n]}
+            </div>
+          `).join("")}
+        </div>
+        ${EX7_SENTENCES.map((it, idx) => {
+          const val = state.ex7[idx] || "";
+          const cls = isChk ? (Number(val) === it.stage ? "correct" : "incorrect") : "";
+          return `
+            <div class="q-block ${cls}" id="ex7s_${idx}" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+              <div style="flex:1;min-width:240px;" class="tts-sent"><strong>${it.num}.</strong> ${it.text}</div>
+              <div>
+                <select class="voice-select" onchange="state.ex7[${idx}]=this.value;saveState();renderExercise();">
+                  <option value="">Select Picture...</option>
+                  ${[1,2,3,4,5,6,7].map(n => `<option value="${n}" ${Number(val)===n?'selected':''}>Picture ${n}</option>`).join("")}
+                </select>
+                ${isChk ? `<span class="feedback-note" style="margin-left:8px;">${Number(val)===it.stage ? '✓' : '✗ Picture ' + it.stage}</span>` : ""}
+              </div>
+            </div>
+          `;
+        }).join("")}
+        ${renderFooterNav(6, true)}
+      </div>`;
+  } else if (s === 7) {
+    box.innerHTML = `
+      <div class="card">
+        <div class="ex-header">
+          <div>
+            <h2 class="ex-title">Unit 1: Exercise 8 — Present Simple Passive</h2>
+            <p class="ex-rubric">Complete each passive sentence using <strong>am / is / are + past participle</strong>.</p>
+          </div>
+        </div>
+        <div style="background:var(--primary-soft);border-left:4px solid var(--primary);padding:12px 14px;border-radius:8px;margin-bottom:16px;font-size:0.92rem;">
+          <strong>Grammar Tip:</strong> Object + <code>am / is / are</code> + past participle.<br>
+          <em>Active:</em> Workers grow the tea for three years. → <em>Passive:</em> The tea <strong>is grown</strong> for three years.
+        </div>
+        ${EX8_ITEMS.map((it, idx) => {
+          const val = state.ex8[idx] || "";
+          const norm = val.trim().toLowerCase().replace(/\s+/g, " ");
+          const ok = it.ans.includes(norm);
+          const inpCls = isChk ? (ok ? "correct" : "incorrect") : "";
+          return `
+            <div class="q-block" id="ex8s_${idx}">
+              <div style="color:var(--text-muted);font-size:0.88rem;margin-bottom:6px;">${it.num}. ${it.active}</div>
+              <div style="font-weight:600;">
+                ${it.before}
+                <input type="text" class="inline-input ${inpCls}" value="${val.replace(/"/g, '&quot;')}" placeholder="is / are + p.p." oninput="state.ex8[${idx}]=this.value;saveState();">
+                ${it.after}
+                ${isChk ? `<span class="feedback-note" style="margin-left:8px;">${ok ? '✓ Correct!' : '✗ Answer: ' + it.ans[0]}</span>` : ""}
+              </div>
+            </div>
+          `;
+        }).join("")}
+        ${renderFooterNav(7, true)}
+      </div>`;
+  } else if (s === 8) {
+    const used = Object.values(state.ex9);
+    box.innerHTML = `
+      <div class="card">
+        <div class="ex-header">
+          <div>
+            <h2 class="ex-title">Unit 1: Exercise 9 — Label the Banana Process Diagram</h2>
+            <p class="ex-rubric">Tap a stage label from the box, then tap the label slot under each picture (1–7).</p>
+          </div>
+        </div>
+        <div class="word-bank">
+          ${EX9_LABELS.map(lbl => `
+            <button class="chip ${activeChip === lbl ? 'active-chip' : ''} ${used.includes(lbl) ? 'used' : ''}" onclick="activeChip = (activeChip === '${lbl}' ? null : '${lbl}'); renderExercise();">${lbl}</button>
+          `).join("")}
+        </div>
+        <div class="stage-grid">
+          ${[1,2,3,4,5,6,7].map(n => {
+            const val = state.ex9[n] || "";
+            const ans = EX9_LABELS[n - 1];
+            const slotCls = isChk ? (val === ans ? "correct" : "incorrect") : (val ? "filled" : "");
+            return `
+              <div class="stage-card">
+                <strong style="color:var(--primary);margin-bottom:4px;">Stage ${n}</strong>
+                ${BANANA_SVGS[n]}
+                <button class="slot-btn ${slotCls}" style="margin-top:8px;width:90%;" onclick="placeEx9(${n})">${val || 'tap to label'}</button>
+                ${isChk && val !== ans ? `<div class="feedback-note" style="color:var(--danger);">✓ ${ans}</div>` : ""}
+              </div>
+            `;
+          }).join("")}
+        </div>
+        ${renderFooterNav(8, true)}
+      </div>`;
+  } else if (s === 9) {
+    const wc = countWords(state.ex10Text);
+    const checklistLabels = [
+      "I wrote an introduction paraphrasing the question.",
+      "I included a clear overview of the main process.",
+      "I covered all 7 stages in logical order.",
+      "I used Present Simple Passive verbs (is picked, are shipped...) and sequencers.",
+      "I avoided personal opinions and wrote at least 150 words."
+    ];
+    box.innerHTML = `
+      <div class="card">
+        <div class="ex-header">
+          <div>
+            <h2 class="ex-title">Unit 1: Exercise 10 — IELTS Writing Task 1 Studio</h2>
+            <p class="ex-rubric">You should spend about 20 minutes on this task. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. <strong>Write at least 150 words.</strong></p>
+          </div>
+          <span class="wc-pill ${wc >= 150 ? 'ready' : ''}" id="ex10Wc">${wc} / 150 words</span>
+        </div>
+
+        <div class="split-layout">
+          <div class="ref-panel">
+            <strong style="display:block;margin-bottom:8px;color:var(--primary);">Process Diagram: Growing Bananas for Supermarkets</strong>
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:8px;">
+              ${[1,2,3,4,5,6,7].map(n => `
+                <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:6px;text-align:center;">
+                  <div style="font-size:0.75rem;font-weight:700;color:var(--primary);">${n}. ${EX9_LABELS[n-1]}</div>
+                  ${BANANA_SVGS[n]}
+                </div>
+              `).join("")}
+            </div>
+
+            <div style="margin-top:12px;padding:10px;background:var(--surface);border-radius:8px;border:1px solid var(--border);font-size:0.84rem;">
+              <strong>Useful Language Bank:</strong><br>
+              • <em>Overview:</em> Overall, the linear process consists of seven stages, beginning with... and ending with...<br>
+              • <em>Sequencers:</em> First of all, Next, After this, Following that, Subsequently, Finally<br>
+              • <em>Passive Verbs:</em> are grown, are picked, are checked / kept / thrown away, are shipped, are placed, are delivered, are bought
+            </div>
+          </div>
+
+          <div>
+            <textarea id="ex10Textarea" class="essay-area" placeholder="Write your IELTS Writing Task 1 report here (at least 150 words)..." oninput="onEssayInput(this.value)">${state.ex10Text || ""}</textarea>
+
+            <div style="margin-top:14px;padding:12px;background:var(--surface-2);border-radius:10px;border:1px solid var(--border);">
+              <strong style="display:block;margin-bottom:8px;font-size:0.9rem;">IELTS Self-Check Rubric:</strong>
+              ${checklistLabels.map((lbl, idx) => `
+                <label class="checklist-item">
+                  <input type="checkbox" ${state.ex10Checks[idx] ? 'checked' : ''} onchange="state.ex10Checks[${idx}]=this.checked;saveState();">
+                  <span>${lbl}</span>
+                </label>
+              `).join("")}
+            </div>
+
+            <div style="margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+              <button class="btn btn-secondary" onclick="toggleModelAnswer()">
+                ${state.ex10ModelShown ? '🙈 Hide Sample Band 7 Report' : '👁️ View Sample Band 7 Report'}
+              </button>
+              <span style="font-size:0.8rem;color:var(--text-muted);">(Best viewed after writing 150+ words)</span>
+            </div>
+
+            ${state.ex10ModelShown ? `
+              <div class="passage-box" style="margin-top:12px;border-left:4px solid var(--success);">
+                <strong style="color:var(--success);display:block;margin-bottom:6px;">Sample Band 7.0 Report (164 words):</strong>
+                <div style="white-space:pre-line;font-size:0.9rem;">${BANANA_MODEL_ANSWER}</div>
+              </div>
+            ` : ""}
+          </div>
+        </div>
+        ${renderFooterNav(9, false)}
+      </div>`;
+  } else {
+    renderResults(box);
+  }
+}
+
+function placeEx3(idx) {
+  if (activeChip) {
+    state.ex3[idx] = activeChip;
+    activeChip = null;
+  } else if (state.ex3[idx]) {
+    delete state.ex3[idx];
+  }
+  saveState();
+  renderExercise();
+}
+
+function placeEx9(stageNum) {
+  if (activeChip) {
+    state.ex9[stageNum] = activeChip;
+    activeChip = null;
+  } else if (state.ex9[stageNum]) {
+    delete state.ex9[stageNum];
+  }
+  saveState();
+  renderExercise();
+}
+
+function movePara(idx, dir) {
+  const target = idx + dir;
+  if (target < 0 || target > 3) return;
+  const arr = [...state.ex6Order];
+  [arr[idx], arr[target]] = [arr[target], arr[idx]];
+  state.ex6Order = arr;
+  saveState();
+  renderExercise();
+}
+
+function onEssayInput(val) {
+  state.ex10Text = val;
+  const wc = countWords(val);
+  const pill = document.getElementById("ex10Wc");
+  if (pill) {
+    pill.textContent = `${wc} / 150 words`;
+    pill.classList.toggle("ready", wc >= 150);
+  }
+  saveState();
+}
+
+function toggleModelAnswer() {
+  const wc = countWords(state.ex10Text);
+  if (!state.ex10ModelShown && wc < 120) {
+    if (!confirm(`You have written ${wc} words so far. Are you sure you want to view the sample report before finishing your draft?`)) return;
+  }
+  state.ex10ModelShown = !state.ex10ModelShown;
+  saveState();
+  renderExercise();
+}
+
+function renderFooterNav(idx, hasCheck) {
+  return `
+    <div class="action-row no-print">
+      <div>
+        ${idx > 0 ? `<button class="btn btn-secondary" onclick="goStep(${idx - 1})">← Previous</button>` : ""}
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        ${hasCheck ? `<button class="btn btn-accent" onclick="checkExercise(${idx})">✓ Check Answers</button>` : ""}
+        <button class="btn btn-primary" onclick="goStep(${idx + 1})">${idx === 9 ? 'Finish & Submit Results →' : 'Next Exercise →'}</button>
+      </div>
+    </div>`;
+}
+
+// Results, Word (.docx) Generator & Telegram Bot Submission
+function renderResults(box) {
+  const { breakdown, earned, total } = computeScores();
+  const pct = Math.round((earned / total) * 100);
+  const mins = Math.max(1, Math.round((Date.now() - state.startTime) / 60000));
+  const reportText = (state.ex10Text || "").trim();
+  const reportWords = countWords(reportText);
+
+  box.innerHTML = `
+    <div class="card">
+      <div class="score-hero">
+        <div style="font-weight:700;color:var(--text-muted);">MINDSET FOR IELTS 1 • UNIT 1: WRITING</div>
+        <div class="score-big">${earned} / ${total} (${pct}%)</div>
+        <div style="font-size:0.95rem;font-weight:600;">
+          Student: <strong>${escapeHtml(state.studentName || "Not Entered")}</strong> • Time Spent: ${mins} min • Task 1 Report: ${reportWords} words
+        </div>
+      </div>
+
+      <table class="breakdown-table">
+        <thead>
+          <tr><th>Exercise</th><th>Score</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          ${breakdown.map(b => `
+            <tr>
+              <td>${b.name}</td>
+              <td><strong>${b.score} / ${b.total}</strong></td>
+              <td>${b.score === b.total ? '<span style="color:var(--success);font-weight:700;">★ Perfect</span>' : '<span style="color:var(--accent);font-weight:600;">Reviewable</span>'}</td>
+            </tr>
+          `).join("")}
+          <tr>
+            <td><strong>Ex 10: Banana Process Report</strong></td>
+            <td><strong>${reportWords} words</strong></td>
+            <td>${reportWords >= 150 ? '<span style="color:var(--success);font-weight:700;">✓ 150+ words met</span>' : '<span style="color:var(--danger);font-weight:600;">Under 150 words</span>'}</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="bot-box no-print" style="margin-top:0;margin-bottom:18px;">
+        <h3 style="margin:0 0 6px;color:var(--primary);font-size:1.05rem;">✈️ Save & Share Results + Report on Telegram</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;color:var(--text-muted);">
+          Save your complete score report and Exercise 10 report as a Microsoft Word (<code>.docx</code>) file, or share your formatted results directly to your Telegram class group.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+          <button class="btn btn-primary" onclick="downloadWordReport()">📄 Save Word File (.docx)</button>
+          <button class="btn btn-success" onclick="shareToTelegram()">✈️ Share on Telegram</button>
+          <button class="btn btn-secondary" onclick="copyTelegramText()">📋 Copy Text Report</button>
+          <button class="btn btn-secondary" onclick="window.print()">🖨️ Print / Save PDF</button>
+          <button class="btn btn-secondary" onclick="retryMistakes()">↺ Retry Only Mistakes</button>
+        </div>
+        <div id="shareStatus" style="margin-top:10px;font-size:0.88rem;font-weight:600;color:var(--success);"></div>
+      </div>
+
+      <div style="margin-top:20px;">
+        <h3 style="margin:0 0 8px;font-size:1rem;">Your Exercise 10 Report Preview:</h3>
+        <div class="passage-box" style="white-space:pre-line;font-size:0.92rem;">${escapeHtml(reportText || "(No report written yet — click Ex 10 above to write your response.)")}</div>
+      </div>
+
+      <div class="action-row no-print">
+        <button class="btn btn-secondary" onclick="goStep(9)">← Back to Exercise 10</button>
+      </div>
+    </div>`;
+}
+
+function retryMistakes() {
+  EX1_QUESTIONS.forEach((q, i) => { if (state.ex1[i] !== q.ans) delete state.ex1[i]; });
+  EX2_CARDS.forEach(c => { if (Number(state.ex2[c.id]) !== c.stage) delete state.ex2[c.id]; });
+  EX3_ITEMS.forEach((it, i) => { if (state.ex3[i] !== it.ans) delete state.ex3[i]; });
+  EX4_ITEMS.forEach((it, i) => { if (state.ex4[i] !== it.ans) delete state.ex4[i]; });
+  EX5_QUESTIONS.forEach((q, i) => { if (state.ex5[i] !== q.ans) delete state.ex5[i]; });
+  EX7_SENTENCES.forEach((it, i) => { if (Number(state.ex7[i]) !== it.stage) delete state.ex7[i]; });
+  EX8_ITEMS.forEach((it, i) => {
+    const val = (state.ex8[i] || "").trim().toLowerCase().replace(/\s+/g, " ");
+    if (!it.ans.includes(val)) delete state.ex8[i];
+  });
+  for (let i = 1; i <= 7; i++) {
+    if (state.ex9[i] !== EX9_LABELS[i - 1]) delete state.ex9[i];
+  }
+  state.checked = {};
+  saveState();
+  goStep(0);
+}
+
+function escapeHtml(s) {
+  return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function escapeXml(s) {
+  return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+}
+
+function buildTextReport() {
+  const { breakdown, earned, total } = computeScores();
+  const pct = Math.round((earned / total) * 100);
+  const name = (state.studentName || "Student").trim();
+  const reportText = (state.ex10Text || "").trim() || "(No report submitted)";
+  const wc = countWords(state.ex10Text);
+
+  let lines = [
+    `📘 MINDSET FOR IELTS 1 — UNIT 1: WRITING`,
+    `👤 Student: ${name}`,
+    `🏆 Auto-Graded Score: ${earned}/${total} (${pct}%)`,
+    ``,
+    ...breakdown.map(b => `• ${b.name}: ${b.score}/${b.total}`),
+    ``,
+    `✍️ EXERCISE 10 — BANANA PROCESS REPORT (${wc} words):`,
+    reportText,
+    ``,
+    `By Teacher Hassani-Nejad | @MohammadJavadH`
+  ];
+  return lines.join("\n");
+}
+
+function copyTelegramText() {
+  const txt = buildTextReport();
+  navigator.clipboard.writeText(txt).then(() => {
+    alert("Full score report + Exercise 10 report copied! Paste it into your Telegram group.");
+  }).catch(() => {
+    prompt("Copy your report below:", txt);
+  });
+}
+
+// Pure-JS Minimal Valid .docx (OOXML ZIP) Generator — Zero External Dependencies
+function createDocxBlob() {
+  const { breakdown, earned, total } = computeScores();
+  const pct = Math.round((earned / total) * 100);
+  const name = (state.studentName || "Student").trim();
+  const dateStr = new Date().toLocaleDateString("en-GB", { year: "numeric", month: "short", day: "numeric" });
+  const reportText = (state.ex10Text || "").trim() || "(No report written)";
+  const wc = countWords(state.ex10Text);
+
+  const pXml = (text, bold = false, sizeHalfPt = 22, color = "1A2332") => {
+    const lines = String(text).split(/\r?\n/);
+    return lines.map(line => `
+      <w:p>
+        <w:r>
+          <w:rPr>
+            ${bold ? "<w:b/>" : ""}
+            <w:color w:val="${color}"/>
+            <w:sz w:val="${sizeHalfPt}"/>
+          </w:rPr>
+          <w:t xml:space="preserve">${escapeXml(line)}</w:t>
+        </w:r>
+      </w:p>`).join("");
+  };
+
+  const docBody = [
+    pXml("MINDSET FOR IELTS LEVEL 1 — UNIT 1: WRITING REPORT", true, 30, "0F766E"),
+    pXml(`Student Name: ${name}   |   Date: ${dateStr}`, true, 22, "334155"),
+    pXml(`Overall Worksheet Score: ${earned} / ${total} (${pct}%)`, true, 24, "15803D"),
+    pXml("------------------------------------------------------------", false, 20, "94A3B8"),
+    pXml("EXERCISES 1–9 SCORE BREAKDOWN", true, 24, "0F766E"),
+    ...breakdown.map(b => pXml(`• ${b.name}: ${b.score} / ${b.total}`, false, 21)),
+    pXml("------------------------------------------------------------", false, 20, "94A3B8"),
+    pXml(`EXERCISE 10: IELTS WRITING TASK 1 — BANANA PROCESS (${wc} words)`, true, 24, "0F766E"),
+    pXml(reportText, false, 22, "111827"),
+    pXml("------------------------------------------------------------", false, 20, "94A3B8"),
+    pXml("By Teacher Hassani-Nejad | Telegram: @MohammadJavadH", true, 20, "0F766E")
+  ].join("");
+
+  const files = [
+    {
+      name: "[Content_Types].xml",
+      data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`
+    },
+    {
+      name: "_rels/.rels",
+      data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`
+    },
+    {
+      name: "word/document.xml",
+      data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${docBody}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134"/></w:sectPr></w:body></w:document>`
+    }
+  ];
+
+  const zipBytes = buildStoreZip(files);
+  return new Blob([zipBytes], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" });
+}
+
+function buildStoreZip(files) {
+  const enc = new TextEncoder();
+  const crcTable = new Uint32Array(256);
+  for (let i = 0; i < 256; i++) {
+    let c = i;
+    for (let k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+    crcTable[i] = c;
+  }
+  const crc32 = (buf) => {
+    let crc = 0xffffffff;
+    for (let i = 0; i < buf.length; i++) crc = crcTable[(crc ^ buf[i]) & 0xff] ^ (crc >>> 8);
+    return (crc ^ 0xffffffff) >>> 0;
+  };
+
+  let offset = 0;
+  const localParts = [];
+  const centralParts = [];
+
+  files.forEach(f => {
+    const nameBytes = enc.encode(f.name);
+    const dataBytes = enc.encode(f.data);
+    const crc = crc32(dataBytes);
+
+    const lh = new Uint8Array(30 + nameBytes.length);
+    const lv = new DataView(lh.buffer);
+    lv.setUint32(0, 0x04034b50, true);
+    lv.setUint16(4, 20, true);
+    lv.setUint16(8, 0, true);
+    lv.setUint32(14, crc, true);
+    lv.setUint32(18, dataBytes.length, true);
+    lv.setUint32(22, dataBytes.length, true);
+    lv.setUint16(26, nameBytes.length, true);
+    lh.set(nameBytes, 30);
+
+    localParts.push(lh, dataBytes);
+
+    const ch = new Uint8Array(46 + nameBytes.length);
+    const cv = new DataView(ch.buffer);
+    cv.setUint32(0, 0x02014b50, true);
+    cv.setUint16(4, 20, true);
+    cv.setUint16(6, 20, true);
+    cv.setUint32(16, crc, true);
+    cv.setUint32(20, dataBytes.length, true);
+    cv.setUint32(24, dataBytes.length, true);
+    cv.setUint16(28, nameBytes.length, true);
+    cv.setUint32(42, offset, true);
+    ch.set(nameBytes, 46);
+
+    centralParts.push(ch);
+    offset += lh.length + dataBytes.length;
+  });
+
+  const centralSize = centralParts.reduce((a, b) => a + b.length, 0);
+  const eocd = new Uint8Array(22);
+  const ev = new DataView(eocd.buffer);
+  ev.setUint32(0, 0x06054b50, true);
+  ev.setUint16(8, files.length, true);
+  ev.setUint16(10, files.length, true);
+  ev.setUint32(12, centralSize, true);
+  ev.setUint32(16, offset, true);
+
+  const totalLen = offset + centralSize + eocd.length;
+  const out = new Uint8Array(totalLen);
+  let pos = 0;
+  [...localParts, ...centralParts, eocd].forEach(arr => {
+    out.set(arr, pos);
+    pos += arr.length;
+  });
+  return out;
+}
+
+function getSafeFileName() {
+  const clean = (state.studentName || "Student").trim().replace(/[^a-zA-Z0-9_\- ]/g, "").replace(/\s+/g, "_") || "Student";
+  return `Mindset1_Unit1_Writing_${clean}.docx`;
+}
+
+function downloadWordReport() {
+  const blob = createDocxBlob();
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = getSafeFileName();
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => {
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }, 300);
+}
+
+function shareToTelegram() {
+  const txt = buildTextReport();
+  const statusEl = document.getElementById("shareStatus");
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).catch(() => {});
+  }
+  const shareUrl = "https://t.me/share/url?url=" + encodeURIComponent(" ") + "&text=" + encodeURIComponent(txt);
+  if (statusEl) {
+    statusEl.textContent = "✓ Opening Telegram share picker — select your class group to post your results and report (also copied to clipboard).";
+  }
+  window.open(shareUrl, "_blank", "noopener");
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  loadState();
+  updateProgress();
+  renderExercise();
+});
+</script>
+</body>
+</html>
